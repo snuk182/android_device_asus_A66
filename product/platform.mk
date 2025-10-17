@@ -9,5 +9,5 @@ PRODUCT_PACKAGES += \
 
 # btnvtool package
 PRODUCT_PACKAGES += \
-    btnvtool \
-    hci_qcomm_init
+    hci_qcomm_init \
+    bdAddrLoader

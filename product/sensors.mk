@@ -1,6 +1,6 @@
 # Sensors configurations
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/configs/sap.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/sap.conf
+    $(DEVICE_PATH)/configs/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
 
 # Sensors packages
 PRODUCT_PACKAGES += \

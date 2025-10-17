@@ -1,3 +1,3 @@
 # Vibrator HIDL interfaces
-PRODUCT_PACKAGES += \
-    android.hardware.vibrator@1.0-service.msm8960
+#PRODUCT_PACKAGES += \
+#    android.hardware.vibrator@1.0-service.msm8960

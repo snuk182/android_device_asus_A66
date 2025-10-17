@@ -34,3 +34,8 @@ type debugfs_asoc, debugfs_type, fs_type;
 # /dev/socket
 type tad_socket, file_type;
 type wifihal_socket, file_type, data_file_type;
+
+# Persist firmware types
+type persist_camera_file, file_type;
+type persist_sensors_file, file_type;
+type persist_wifi_file, file_type;

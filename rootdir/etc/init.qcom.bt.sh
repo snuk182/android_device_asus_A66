@@ -51,15 +51,20 @@ failed ()
 # BR/EDR & LE power class configurations
 POWER_CLASS=`getprop qcom.bt.dev_power_class`
 LE_POWER_CLASS=`getprop qcom.bt.le_dev_pwr_class`
+DUTADDR=`getprop net.btdut.address`
 
 #find the transport type
 TRANSPORT=`getprop ro.qualcomm.bt.hci_transport`
 logi "Transport : $TRANSPORT"
+logi "DUTADDR : $DUTADDR"
 
 #load bd addr
-btnvtool -O
-BDADDR=$(btnvtool --print-all-nv 2>&1 | \
-    awk '/--board-address/ { split($2, mac, "."); printf("%s:%s:%s:%s:%s:%s\n", mac[6], mac[5], mac[4], mac[3], mac[2], mac[1]); }')
+if [$DUTADDR == ""]
+then
+BDADDR=`/system/vendor/bin/bdAddrLoader -f /asusdata/bt_nv.bin -h -x`
+else
+BDADDR=`/system/vendor/bin/bdAddrLoader -p net.btdut.address -s -x`
+fi
 
 setprop bluetooth.status off
 setprop vendor.bluetooth.status off

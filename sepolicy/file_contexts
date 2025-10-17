@@ -37,8 +37,10 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power@1\.[0-9]+-service.*       u:object_r:hal_power_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.vibrator@1\.0-service\..*       u:object_r:hal_vibrator_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.wifi@1\.0-service\..*           u:object_r:hal_wifi_default_exec:s0
-#/(vendor|system/vendor)/bin/btnvtool	  					u:object_r:btnvtool_exec:s0
+/(vendor|system/vendor)/bin/bdAddrLoader           u:object_r:bluetooth_loader_exec:s0
 /(vendor|system/vendor)/bin/thermanager                                           u:object_r:thermanager_exec:s0
+/(vendor|system/vendor)/bin/conn_init              u:object_r:conn_init_exec:s0
+/(vendor|system/vendor)/bin/init\.A66\.wifi\.sh    u:object_r:conn_init_exec:s0
 
 # /sys
 /sys/block/mmcblk1/queue/iosched/slice_idle                                       u:object_r:sysfs_block_iosched:s0

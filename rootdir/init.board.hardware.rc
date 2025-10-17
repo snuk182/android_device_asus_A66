@@ -91,6 +91,13 @@ service secchand /system/bin/secchand
     class core
     seclabel u:r:secchand:s0
 
+service wcnss_init /system/vendor/bin/init.qcom.wifi.sh
+    class late_start
+    user system
+    group system wifi
+    disabled
+    oneshot
+
 # Override sensors HAL service
 service vendor.sensors-hal-1-0 /vendor/bin/hw/android.hardware.sensors@1.0-service
     class hal

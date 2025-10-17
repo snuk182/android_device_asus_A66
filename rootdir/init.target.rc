@@ -39,9 +39,13 @@ on fs
 
     mount_all /vendor/etc/fstab.qcom --early
 
-    mkdir /data/asusdata 0775 system system
+    mkdir /data/asusdata 0755 system system
     symlink /asusdata /data/asusdata
-
+    
+    mkdir /data/amit 0755 system system
+    copy /asusdata/AMI304_Config.ini /data/amit/
+    chmod 0755 /data/amit/AMI304_Config.ini
+    
     restorecon /data/misc/audio/mbhc.bin
     restorecon /data/misc/audio/wcd9310_anc.bin
 
