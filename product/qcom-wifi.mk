@@ -4,7 +4,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.wifi.direct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.direct.xml
 
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/rootdir/etc/init.qcom.wifi.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.wifi.sh
+    $(DEVICE_PATH)/rootdir/etc/init.qcom.wifi.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.A66.wifi.sh
 
 # WiFi packages
 PRODUCT_PACKAGES += \

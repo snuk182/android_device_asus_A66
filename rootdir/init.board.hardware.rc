@@ -91,11 +91,14 @@ service secchand /system/bin/secchand
     class core
     seclabel u:r:secchand:s0
 
-service wcnss_init /system/vendor/bin/init.qcom.wifi.sh
+# Runs once at late_start (like device/asus/padfone): conn_init copies the
+# WCNSS NV/cfg to /data/misc/wifi (targets of the vendor/firmware/wlan/prima
+# symlinks) and "echo 1 > /dev/wcnss_wlan" boots the Riva (WCNSS) core, which
+# the built-in prima driver and hci_qcomm_init (BT over SMD) both need.
+service wcnss_init /system/vendor/bin/init.A66.wifi.sh
     class late_start
     user system
     group system wifi
-    disabled
     oneshot
 
 # Override sensors HAL service

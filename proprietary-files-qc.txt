@@ -29,11 +29,9 @@ vendor/lib/libdiag.so
 bin/fm_qsoc_patches
 
 # GPS
-lib/hw/gps.default.so
+lib/hw/gps.default.so:vendor/lib/hw/gps.default.so
 lib/libgps.utils.so
 lib/libloc_api_v02.so
-lib/libloc_core.so
-lib/libloc_ds_api.so
 lib/libloc_eng.so
 vendor/lib/libgeofence.so
 vendor/lib/libizat_core.so
@@ -103,14 +101,13 @@ lib/lib_asb_tee.so
 lib/libQSEEComAPI.so
 lib/libidd.so
 lib/libkeyctrl.so
-lib/libpin-cache.so
 lib/libs1sl.so
 
 # STLport
 vendor/lib/libstlport.so
 
 # Time services
--vendor/lib/libtime_genoff.so
+lib/libtime_genoff.so
 
 # UI
 vendor/lib/libuiblur.so

@@ -47,6 +47,19 @@ subsystem msm_camera
 /dev/mpuirq               0600  system      system
 /dev/timerirq             0600  system      system
 
+# InvenSense MPU-6050 variant, accel IRQ, light/proximity (stock 10.5.1.4
+# ueventd.rc). The stock sensors HAL opens all of these.
+/dev/accelirq             0660  system      system
+/dev/mpu6050              0660  system      system
+/dev/mpuirq_6050          0660  system      system
+/dev/accelirq_6050        0660  system      system
+/dev/timerirq_6050        0660  system      system
+/dev/psensor              0660  system      system
+/dev/lsensor              0660  system      system
+/sys/devices/virtual/sensors/lsensor   switch     0664  system  system
+/sys/devices/virtual/sensors/psensor   switch     0664  system  system
+/sys/devices/virtual/sensors/lsensor   calvalue   0664  system  system
+
 # the DIAG device node is not world writable/readable.
 /dev/diag                 0660   radio      radio
 

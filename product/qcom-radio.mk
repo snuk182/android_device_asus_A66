@@ -2,9 +2,8 @@
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml
 
-# RIL packages
-PRODUCT_PACKAGES += \
-    libtime_genoff
+# RIL: libtime_genoff.so (needed by the stock libril-qc-qmi-1.so) is installed
+# as a blob by vendor/asus/A66/A66-vendor.mk; there is no module for it.
 
 # Data properties
 PRODUCT_PROPERTY_OVERRIDES += \
